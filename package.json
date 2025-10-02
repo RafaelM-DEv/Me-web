@@ -1,0 +1,79 @@
+{
+    "name": "next-typescript-template",
+    "version": "0.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint",
+        "lint:fix": "next lint --fix",
+        "prettier": "prettier . --check",
+        "prettier:fix": "prettier . --write",
+        "format": "pnpm lint:fix && pnpm prettier:fix",
+        "cypress": "cypress open",
+        "component-test": "cypress run --component",
+        "e2e-test": "cypress run --e2e",
+        "type-check": "tsc --project tsconfig.json --pretty --noEmit",
+        "prepare": "husky install",
+        "commit": "git-cz"
+    },
+    "dependencies": {
+        "@radix-ui/react-popover": "^1.0.7",
+        "@radix-ui/react-select": "^2.0.0",
+        "@radix-ui/react-slot": "^1.0.2",
+        "@radix-ui/react-switch": "^1.0.3",
+        "@radix-ui/react-toast": "^1.1.5",
+        "@radix-ui/react-tooltip": "^1.0.7",
+        "@tanstack/react-query": "4.29.5",
+        "axios": "^1.6.3",
+        "class-variance-authority": "^0.7.0",
+        "clsx": "^2.0.0",
+        "date-fns": "^3.0.6",
+        "lucide-react": "^0.300.0",
+        "next": "14.0.3",
+        "react": "18.2.0",
+        "react-day-picker": "^8.10.0",
+        "react-dom": "18.2.0",
+        "recharts": "^2.10.3",
+        "tailwind-merge": "^2.2.0",
+        "tailwindcss-animate": "^1.0.7"
+    },
+    "devDependencies": {
+        "@commitlint/cli": "^18.4.3",
+        "@commitlint/config-conventional": "^18.4.3",
+        "@types/node": "20.10.3",
+        "@types/react": "18.2.42",
+        "@types/react-dom": "18.2.17",
+        "@typescript-eslint/eslint-plugin": "^6.15.0",
+        "@typescript-eslint/parser": "^6.15.0",
+        "autoprefixer": "10.4.16",
+        "commitizen": "^4.3.0",
+        "cypress": "^13.6.1",
+        "cz-conventional-changelog": "^3.3.0",
+        "eslint": "8.55.0",
+        "eslint-config-next": "14.0.3",
+        "eslint-config-prettier": "^9.1.0",
+        "eslint-plugin-import": "^2.29.1",
+        "eslint-plugin-prettier": "^5.1.1",
+        "eslint-plugin-react": "^7.33.2",
+        "eslint-plugin-react-hooks": "^4.6.0",
+        "husky": "^8.0.3",
+        "postcss": "8.4.32",
+        "prettier": "^3.1.1",
+        "prettier-plugin-tailwindcss": "^0.5.9",
+        "tailwind-scrollbar": "^3.0.5",
+        "tailwindcss": "3.3.6",
+        "typescript": "5.3.3"
+    },
+    "eslintConfig": {
+        "eslintConfig": {
+            "extends": "./.eslintrc.json"
+        }
+    },
+    "config": {
+        "commitizen": {
+            "path": "cz-conventional-changelog"
+        }
+    }
+}
